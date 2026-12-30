@@ -1,0 +1,6 @@
+httpx
+aiohttp
+requests
+urllib3
+pycryptodome
+PySocks
