@@ -213,7 +213,7 @@ async def handle_get_stats(request: web.Request) -> web.Response:
 
 
 # ==================== LEGACY SERVER (unused at runtime) ====================
-async def start_web_dashboard(host: str = "0.0.0.0", port: int = 20333):
+async def start_web_dashboard(host: str = "0.0.0.0", port: int = 8080):
     """
     Legacy lightweight server. Not used — main.py imports
     start_web_dashboard from auth_layer.py instead (which serves the
