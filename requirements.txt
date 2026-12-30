@@ -6,3 +6,4 @@ pycryptodome
 PySocks
 google-play-scraper
 protobuf-decoder
+protobuf>=5.26.0
