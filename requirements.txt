@@ -5,3 +5,4 @@ urllib3
 pycryptodome
 PySocks
 google-play-scraper
+protobuf-decoder
